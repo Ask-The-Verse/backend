@@ -4,7 +4,7 @@ go 1.26
 
 require (
 	github.com/joho/godotenv v1.5.1
-	github.com/openai/openai-go/v3 v3.50.0
+	github.com/openai/openai-go/v3 v3.52.0
 	golang.org/x/term v0.45.0
 )
 
